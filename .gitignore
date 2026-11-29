@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+simulator.key
+test_folder/
+logs/*.log
+sample.txt
+sample.zip
+random.bin
+*.locked
