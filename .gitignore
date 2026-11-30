@@ -7,3 +7,13 @@ sample.txt
 sample.zip
 random.bin
 *.locked
+.venv/
+mvenv/
+.env
+.env.*
+!.env.example
+experiments/
+experiments/_run.json
+experiments/results.json
+.coverage
+.pytest_cache/

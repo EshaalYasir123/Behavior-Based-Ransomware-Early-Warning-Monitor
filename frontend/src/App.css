@@ -1,0 +1,136 @@
+body 
+{ 
+  margin: 0; 
+  font-family: system-ui, sans-serif; 
+  background: #f5f6f8; 
+  color: #1c1e21; 
+}
+
+.page 
+{ 
+  max-width: 960px; 
+  margin: 0 auto; 
+  padding: 24px; 
+}
+
+header 
+{ 
+  display: flex; 
+  justify-content: space-between; 
+  align-items: center; 
+}
+
+h1 
+{ 
+  font-size: 22px; 
+}
+
+.badge 
+{ 
+  padding: 6px 14px; 
+  border-radius: 20px; 
+  font-weight: 600; 
+}
+
+.green 
+{ 
+  background: #d9f5e1; 
+  color: #17692f; 
+}
+
+.red 
+{ background: #fde0e0; 
+  color: #a11414; 
+}
+
+.warn 
+{ 
+  background: #fff3cd; 
+  padding: 8px 12px; 
+  border-radius: 6px; 
+}
+
+nav 
+{ 
+  display: flex; 
+  gap: 8px; 
+  margin: 16px 0; 
+}
+
+nav button 
+{ 
+  padding: 8px 16px; 
+  border: 1px solid #ccd; 
+  background: #fff; 
+  border-radius: 6px; 
+  cursor: pointer; 
+}
+
+nav button.on 
+{ 
+  background: #1c1e21; 
+  color: #fff; 
+}
+
+table 
+{ 
+  width: 100%; 
+  border-collapse: collapse; 
+  background: #fff; 
+  border-radius: 8px; 
+  overflow: hidden; 
+}
+
+th, td 
+{ 
+  padding: 10px 12px; 
+  text-align: left; 
+  border-bottom: 1px solid #eee; 
+  font-size: 14px; 
+}
+
+th 
+{ 
+  background: #eef0f4; 
+}
+
+.chip 
+{ 
+  background: #e6ecff; 
+  color: #2a3f9e; 
+  padding: 2px 8px; 
+  border-radius: 10px; 
+  margin-right: 4px; 
+  font-size: 12px; 
+}
+
+.log 
+{ 
+  background: #111; 
+  color: #9fef9f; 
+  padding: 16px; 
+  border-radius: 8px; 
+  overflow-x: auto; 
+  font-size: 13px; 
+}
+
+td.ok 
+{ 
+  background: #e3f7e8; 
+  color: #17692f; 
+  font-weight: 600; 
+}
+
+td.bad 
+{ 
+  background: #fde0e0; 
+  color: #a11414; 
+  font-weight: 600; 
+}
+
+.note 
+{ 
+  font-size: 13px; 
+  color: #555; 
+  margin-top: 8px; 
+}
